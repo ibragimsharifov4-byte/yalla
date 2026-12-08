@@ -34,18 +34,34 @@ public class MenuItemService(IMenuItemRepository menuItemRepository) : IMenuItem
         : new ApiResponse<bool>(HttpStatusCode.NotFound , "MenuItem not found" , false);
     }
 
-    public async Task<ApiResponse<List<MenuItemDto>>> GetAllMenuItems()
+    public async Task<ApiResponse<PagedResult<MenuItemDto>>> GetAllMenuItems(MenuItemFilterDto filter)
     {
-        var res = await _repository.GetAllMenuItems();
-        var list = res.Select(x => new MenuItemDto
+        // Защита от некорректных значений из query string.
+        var pageNumber = filter.PageNumber < 1 ? 1 : filter.PageNumber;
+        var pageSize = filter.PageSize < 1 ? 10 : filter.PageSize;
+        pageSize = Math.Min(pageSize, 100);
+
+        var (items, totalCount) = await _repository.GetAllMenuItems(
+            pageNumber, pageSize, filter.Name, filter.Category,
+            filter.MinPrice, filter.MaxPrice);
+
+        var result = new PagedResult<MenuItemDto>
         {
-            MenuId = x.MenuId,
-            Name = x.Name,
-            Description = x.Description,
-            Price = x.Price,
-            Category = x.Category
-        }).ToList();
-        return new ApiResponse<List<MenuItemDto>>(HttpStatusCode.OK , "List of menuitems" , list);
+            Items = items.Select(x => new MenuItemDto
+            {
+                MenuId = x.MenuId,
+                Name = x.Name,
+                Description = x.Description,
+                Price = x.Price,
+                Category = x.Category
+            }).ToList(),
+            TotalCount = totalCount,
+            PageNumber = pageNumber,
+            PageSize = pageSize
+        };
+
+        return new ApiResponse<PagedResult<MenuItemDto>>(
+            HttpStatusCode.OK, "List of menu items", result);
     }
 
     public async Task<ApiResponse<MenuItemDto>> GetMenuItem(int id)

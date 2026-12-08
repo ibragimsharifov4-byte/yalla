@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\WebApi\\WebApi.csproj": {}
+    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\WebApi\\WebApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj": {
+    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj",
+        "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj",
         "projectName": "Application",
-        "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj",
+        "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj",
         "packagesPath": "C:\\Users\\mardin it\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Application\\obj\\",
+        "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mardin it\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -27,8 +27,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj"
+              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj"
               }
             }
           }
@@ -43,7 +43,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -65,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -343,14 +343,14 @@
         }
       }
     },
-    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj": {
+    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj",
+        "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj",
         "packagesPath": "C:\\Users\\mardin it\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\obj\\",
+        "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mardin it\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -378,7 +378,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -406,7 +406,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -684,14 +684,14 @@
         }
       }
     },
-    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj": {
+    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj",
         "projectName": "Infrastructure",
-        "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj",
+        "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj",
         "packagesPath": "C:\\Users\\mardin it\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mardin it\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -707,11 +707,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj": {
-                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj"
+              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj": {
+                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj"
               },
-              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj"
+              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj"
               }
             }
           }
@@ -726,7 +726,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -736,6 +736,14 @@
             "Dapper": {
               "target": "Package",
               "version": "[2.1.89, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.0, )"
             },
             "Npgsql.EntityFrameworkCore.PostgreSQL": {
               "target": "Package",
@@ -758,7 +766,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -1036,14 +1044,14 @@
         }
       }
     },
-    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\WebApi\\WebApi.csproj": {
+    "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\WebApi\\WebApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\WebApi\\WebApi.csproj",
+        "projectUniqueName": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\WebApi\\WebApi.csproj",
         "projectName": "WebApi",
-        "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\WebApi\\WebApi.csproj",
+        "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\WebApi\\WebApi.csproj",
         "packagesPath": "C:\\Users\\mardin it\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\WebApi\\obj\\",
+        "outputPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\WebApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\mardin it\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -1059,14 +1067,14 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj": {
-                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj"
+              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj": {
+                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Application\\Application.csproj"
               },
-              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj"
+              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Domain\\Domain.csproj"
               },
-              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj"
+              "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\mardin it\\OneDrive\\Desktop\\.net projects\\week4\\YallaDelivery_Pagination_Filtering\\YallaDelivery\\YallaDelivery\\Infrastructure\\Infrastructure.csproj"
               }
             }
           }
@@ -1081,7 +1089,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -1122,7 +1130,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

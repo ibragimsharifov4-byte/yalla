@@ -7,7 +7,7 @@ namespace Infrastructure.Repositories;
 
 public class MenuItemRepository(AppDbContext appDbContext) : IMenuItemRepository
 {
-    private AppDbContext _context = appDbContext;
+    private readonly AppDbContext _context = appDbContext;
 
     public async Task<bool> AddMenuItem(MenuItem menuItem)
     {
@@ -27,10 +27,33 @@ public class MenuItemRepository(AppDbContext appDbContext) : IMenuItemRepository
         return res > 0;
     }
 
-    public async Task<List<MenuItem>> GetAllMenuItems()
+    public async Task<(List<MenuItem> Items, int TotalCount)> GetAllMenuItems(
+        int pageNumber, int pageSize, string? name, string? category,
+        decimal? minPrice, decimal? maxPrice)
     {
-        var menuItems = await _context.MenuItems.Include(e => e.Menu).ToListAsync();
-        return menuItems;
+        var query = _context.MenuItems.AsNoTracking().AsQueryable();
+
+        if (!string.IsNullOrWhiteSpace(name))
+            query = query.Where(x => x.Name.ToLower().Contains(name.Trim().ToLower()));
+
+        if (!string.IsNullOrWhiteSpace(category))
+            query = query.Where(x => x.Category.ToLower().Contains(category.Trim().ToLower()));
+
+        if (minPrice.HasValue)
+            query = query.Where(x => x.Price >= minPrice.Value);
+
+        if (maxPrice.HasValue)
+            query = query.Where(x => x.Price <= maxPrice.Value);
+
+        var totalCount = await query.CountAsync();
+
+        var items = await query
+            .OrderBy(x => x.Id)
+            .Skip((pageNumber - 1) * pageSize)
+            .Take(pageSize)
+            .ToListAsync();
+
+        return (items, totalCount);
     }
 
     public async Task<MenuItem> GetMenuItem(int id)

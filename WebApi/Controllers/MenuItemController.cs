@@ -9,12 +9,13 @@ namespace WebApi.Controllers;
 [Route("api/[controller]")]
 public class MenuItemController(IMenuItemService menuItemService) : ControllerBase
 {
-    private IMenuItemService _service = menuItemService;
+    private readonly IMenuItemService _service = menuItemService;
 
     [HttpGet]
-    public async Task<ApiResponse<List<MenuItemDto>>> GetAllMenuItems()
+    public async Task<ApiResponse<PagedResult<MenuItemDto>>> GetAllMenuItems(
+        [FromQuery] MenuItemFilterDto filter)
     {
-        return await _service.GetAllMenuItems();
+        return await _service.GetAllMenuItems(filter);
     }
 
     [HttpGet("{id}")]
@@ -36,8 +37,8 @@ public class MenuItemController(IMenuItemService menuItemService) : ControllerBa
     }
 
     [HttpPut]
-    public async Task<ApiResponse<bool>> UpdateMenuItem(MenuItemDto menuItem , int id)
+    public async Task<ApiResponse<bool>> UpdateMenuItem(MenuItemDto menuItem, int id)
     {
-        return await _service.UpdateMenuItem(menuItem , id);
+        return await _service.UpdateMenuItem(menuItem, id);
     }
 }
